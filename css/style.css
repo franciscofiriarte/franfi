@@ -5,9 +5,12 @@
 }
 
 body {
+  display: flex;
+  gap: 3rem;
   background: var(--bg);
   color: var(--text);
-  font-family: inconsolata, monospace; 
+  font-family: inconsolata, monospace;
+  font-size: 1.25rem;
 }
 
 a {
@@ -37,3 +40,36 @@ nav {
   flex-direction: column;
   gap: 2rem;
 }
+
+main {
+  width: 30rem;
+  margin-top: 4rem;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: normal;
+  margin: 0;
+}
+
+.links {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  padding: 0;
+}
+
+.links a:hover {
+  color: var(--accent);
+}
+
+.links li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.icon {
+  width: 1rem;
+}
+
