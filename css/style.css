@@ -120,3 +120,31 @@ article h3 {
 ::selection {
   background: color-mix(in srgb, var(--accent) 40%, var(--bg));
 }
+
+@media (max-width: 45rem) {
+  body {
+    flex-direction: column;
+    gap: 0;
+    font-size: 1rem;
+  }
+
+  header {
+    width: auto;
+    margin: 2rem 1.5rem 0;
+  }
+
+  nav {
+    flex-direction: row;
+    gap: 1.5rem;
+  }
+
+  main {
+    width: auto;
+    margin: 2rem 1.5rem;
+  }
+
+  .links {
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+}
